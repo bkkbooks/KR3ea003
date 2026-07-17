@@ -487,6 +487,7 @@ markers:
   - {type: substitution, offset: 947, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
   - {type: 'tls:seg', offset: 950, content: '', id: KR3ea003_jc_007-d12.d4.d2.p5s29}
   - {type: punctuation, offset: 950, content: (, id: KR3ea003_jc_007-bkkpn239}
+  - {type: 'voice:problem', offset: 950, length: 70, id: KR3ea003_bkk_007-bkkvprob1, source: parens, bucket: body, code: expected-close, message: 'expected '')'' after ''('' at offset 950, got ''('' at offset 1020'}
   - {type: punctuation, offset: 955, content: ，, id: KR3ea003_jc_007-bkkpn240}
   - {type: 'tls:seg', offset: 955, content: '', id: KR3ea003_jc_007-d12.d4.d2.p5s30}
   - {type: punctuation, offset: 958, content: ，, id: KR3ea003_jc_007-bkkpn241}
@@ -4827,4 +4828,4 @@ markers:
   - {type: punctuation, offset: 8863, content: 」, id: KR3ea003_jc_007-bkkpn2452}
   - {type: xml-element, offset: 8863, content: '', id: KR3ea003_jc_007-d12.d7.d2p4_end, name: p, role: close, attrs: {'xml:id': KR3ea003_jc_007-d12.d7.d2p4}}
   back: []
-hash: sha256:834010bec89f2d20a4e20a0483cf5b943d5638364913f22cd196db670d083c85
+hash: sha256:b7e4893c07d018d6588137f2bcb19bbf1285a89e3703cd8c28a50f465c09b13a

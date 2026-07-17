@@ -44,6 +44,7 @@ markers:
   - {type: 'tls:seg', offset: 111, content: '', id: KR3ea003_jc_023-d28.d4.d2.p2s5}
   - {type: 'tls:seg', offset: 116, content: '', id: KR3ea003_jc_023-d28.d4.d2.p2s6}
   - {type: punctuation, offset: 116, content: (, id: KR3ea003_jc_023-bkkpn20}
+  - {type: 'voice:problem', offset: 116, length: 55, id: KR3ea003_jc_023-bkkvprob1, source: parens, bucket: body, code: expected-close, message: 'expected '')'' after ''('' at offset 116, got ''('' at offset 171'}
   - {type: punctuation, offset: 127, content: ，, id: KR3ea003_jc_023-bkkpn21}
   - {type: 'tls:seg', offset: 127, content: '', id: KR3ea003_jc_023-d28.d4.d2.p2s7}
   - {type: punctuation, offset: 138, content: 。, id: KR3ea003_jc_023-bkkpn22}
@@ -3145,4 +3146,4 @@ markers:
   - {type: punctuation, offset: 6746, content: ), id: KR3ea003_jc_023-bkkpn1689}
   - {type: xml-element, offset: 6746, content: '', id: KR3ea003_jc_023-d28.d7.d2p7_end, name: p, role: close, attrs: {'xml:id': KR3ea003_jc_023-d28.d7.d2p7}}
   back: []
-hash: sha256:f30ca656f2201270f47a5ca250179252f9f60a2254139f91e767ee13df8efdf7
+hash: sha256:f5a04d33717820605ed3fd20a716168bf6f42705302206722e5781b3afdac2c7
